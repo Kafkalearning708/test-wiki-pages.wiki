@@ -11,7 +11,7 @@ flowchart TD
     helm --> templates
     
     src --> main 
-     click main "https://github.com/Kafkalearning708/test-wiki-pages/wiki" _blank
+     click main "https://github.com/Kafkalearning708/test-wiki-pages" _blank
     src --> test
     
     main --> avro
