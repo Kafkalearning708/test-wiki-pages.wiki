@@ -1,45 +1,127 @@
 ## Project Structure
+
 <details>
-<summary>📁 Cash-Transfer-Service</summary>
+<summary>📁 Root</summary>
 
 - <details>
-  <summary>📁 .github/</summary>
-  - 📁 workflows/
+  <summary>📁 .github</summary>
+  
+  - 📁 workflows
   </details>
 
 - <details>
-  <summary>📁 src/</summary>
+  <summary>📁 distribution</summary>
   
   - <details>
-    <summary>📁 main/</summary>
+    <summary>📁 helm</summary>
     
-    - <details>
-      <summary>📁 java/</summary>
-  \- com/example/integration/cash/transfer/service/<br>
-\- constants/<br>
-\- dto/<br>
-\- entity/<br>
-\- pojo/<br>
-\- repository/<br>
-\- route_enhancement/<br>
-\- service/<br>
-\- serviceImpl/<br>
-\- utils/
+    - 📁 templates
+    </details>
+  </details>
 
+- <details>
+  <summary>📁 src</summary>
+  
+  - <details>
+    <summary>📁 main</summary>
+    
+    - 📁 avro
+    - <details>
+      <summary>📁 java</summary>
+      
+      - <details>
+        <summary>📁 com</summary>
+        
+        - <details>
+          <summary>📁 example</summary>
+          
+          - <details>
+            <summary>📁 integration</summary>
+            
+            - <details>
+              <summary>📁 cash</summary>
+              
+              - <details>
+                <summary>📁 transfer</summary>
+                
+                - <details>
+                  <summary>📁 service</summary>
+                  
+                  - 📁 constants
+                  - 📁 dto
+                  - 📁 entity
+                  - 📁 pojo
+                  - 📁 repository
+                  - 📁 route_enhancement
+                  - 📁 service
+                  - 📁 serviceImpl
+                  - 📁 utils
+                  </details>
+                </details>
+              </details>
+            </details>
+          </details>
+        </details>
       </details>
     
-    - 📁 resources/
-      - database/scripts/
+    - 📁 openapi
+    - <details>
+      <summary>📁 resources</summary>
+      
+      - <details>
+        <summary>📁 database</summary>
+        
+        - 📁 scripts
+        </details>
+      </details>
+    
+    - 📁 xjb
+    - <details>
+      <summary>📁 xsd</summary>
+      
+      - 📁 common
+      </details>
     </details>
   
   - <details>
-    <summary>📁 test/</summary>
-    - java/... (same structure as main)
-    - resources/
-      - mappings/
-      - testdatabase/scripts/
+    <summary>📁 test</summary>
+    
+    - <details>
+      <summary>📁 java</summary>
+      
+      - <details>
+        <summary>📁 com</summary>
+        
+        - <details>
+          <summary>📁 example</summary>
+          
+          - <details>
+            <summary>📁 integration</summary>
+            
+            - <details>
+              <summary>📁 cash</summary>
+              
+              - <details>
+                <summary>📁 transfer</summary>
+                
+                - 📁 service
+                </details>
+              </details>
+            </details>
+          </details>
+        </details>
+      </details>
+    
+    - <details>
+      <summary>📁 resources</summary>
+      
+      - 📁 mappings
+      - <details>
+        <summary>📁 testdatabase</summary>
+        
+        - 📁 scripts
+        </details>
+      </details>
     </details>
   </details>
-
-- 📁 distribution/helm/templates/
 </details>
