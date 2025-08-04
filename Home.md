@@ -1,3 +1,20 @@
-## Project Structure
+## Project Structure (Plain Text with Links)
 
-[data] (https://google.com)
+```
+📁 [Root](#)
+├── 📁 [.github](https://example.com/.github)
+│   └── 📁 [workflows](https://example.com/.github/workflows)
+├── 📁 [distribution](https://example.com/distribution)
+│   └── 📁 [helm](https://example.com/distribution/helm)
+│       └── 📁 [templates](https://example.com/distribution/helm/templates)
+└── 📁 [src](https://example.com/src)
+    ├── 📁 [main](https://example.com/src/main)
+    │   ├── 📁 [avro](https://example.com/src/main/avro)
+    │   ├── 📁 [java](https://example.com/src/main/java)
+    │   │   └── 📁 [com](https://example.com/src/main/java/com)
+    │   │       └── ... (more nested folders)
+    │   └── 📁 [resources](https://example.com/src/main/resources)
+    └── 📁 [test](https://example.com/src/test)
+        ├── 📁 [java](https://example.com/src/test/java)
+        └── 📁 [resources](https://example.com/src/test/resources)
+```
