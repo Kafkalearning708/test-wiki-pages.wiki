@@ -1,19 +1,25 @@
-## Project Structure  
-<details>
-<summary>Click to expand/collapse</summary>
-
-```plaintext
-my-project/
-├── src/
-│   ├── main/
-│   │   ├── Router/
-│   │   ├── Mapper/
-│   │   └── Transformer/
-│   └── test/
-│       └── resources/
-├── docs/
-│   ├── index.html
-│   └── structure.json
-└── README.md
-```
-</details>
+## Project Structure
+- <details>
+  <summary>📁 my-project/</summary>
+  
+  - <details>
+    <summary>📁 src/</summary>
+    
+    - <details>
+      <summary>📁 main/</summary>
+      - Router/
+      - Mapper/
+      - Transformer/
+      </details>
+    - <details>
+      <summary>📁 test/</summary>
+      - resources/
+      </details>
+    </details>
+  - <details>
+    <summary>📁 docs/</summary>
+    - index.html
+    - structure.json
+    </details>
+  - README.md
+  </details>
