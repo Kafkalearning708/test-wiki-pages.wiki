@@ -1,7 +1,7 @@
 ## Project Structure  
 <details>
 <summary>Click to expand/collapse</summary>
-
+```` 
 my-project/
 ├── src/
 │   ├── main/
@@ -14,5 +14,5 @@ my-project/
 │   ├── index.html
 │   └── structure.json
 └── README.md
-
+````
 </details>
