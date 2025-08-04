@@ -1,7 +1,7 @@
 ## Project Structure
 
 <details>
-<summary>📁 Root</summary>
+<summary>📁 Cash Transfer Service</summary>
 
 - <details>
   <summary>📁 .github</summary>
