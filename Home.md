@@ -1,6 +1,6 @@
 ## Project Structure
 <details>
-<summary>📁 Root</summary>
+<summary>📁 Cash-Transfer-Service</summary>
 
 - <details>
   <summary>📁 .github/</summary>
@@ -15,7 +15,8 @@
     
     - <details>
       <summary>📁 java/</summary>
-        - com/example/integration/cash/transfer/service/
+     - <details>
+       <summary> - com/example/integration/cash/transfer/service/ </summary>
           - constants/
           - dto/
           - entity/
@@ -25,6 +26,7 @@
           - service/
           - serviceImpl/
           - utils/
+         </details>
       </details>
     
     - 📁 resources/
