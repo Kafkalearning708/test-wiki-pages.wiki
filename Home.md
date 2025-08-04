@@ -10,7 +10,7 @@ flowchart TD
     distribution --> helm
     helm --> templates
     
-    src --> main
+    src --> [main] (https://github.com/Kafkalearning708/test-wiki-pages/wiki)
     src --> test
     
     main --> avro
