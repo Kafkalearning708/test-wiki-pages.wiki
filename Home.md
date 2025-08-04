@@ -15,7 +15,7 @@
     
     - <details>
       <summary>📁 java/</summary>
-      ```
+      ```plaintext
       - com/example/integration/cash/transfer/service/
         - constants/
         - dto/
