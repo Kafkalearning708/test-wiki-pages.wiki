@@ -15,16 +15,18 @@
     
     - <details>
       <summary>📁 java/</summary>
-      - com/example/integration/cash/transfer/service/ 
-          - constants/
-          - dto/
-          - entity/
-          - pojo/
-          - repository/
-          - route_enhancement/
-          - service/
-          - serviceImpl/
-          - utils/
+      ```plaintext
+- com/example/integration/cash/transfer/service/<br>
+- constants/<br>
+- dto/<br>
+- entity/<br>
+- pojo/<br>
+- repository/<br>
+- route_enhancement/<br>
+- service/<br>
+- serviceImpl/<br>
+- utils/
+```
       </details>
     
     - 📁 resources/
