@@ -1,7 +1,8 @@
 ## Project Structure  
 <details>
 <summary>Click to expand/collapse</summary>
-``` plaintext
+
+```plaintext
 my-project/
 ├── src/
 │   ├── main/
