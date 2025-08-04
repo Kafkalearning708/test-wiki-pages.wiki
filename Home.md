@@ -1,5 +1,5 @@
 ## Project Structure  
-<details>
+
 <summary>Click to expand/collapse</summary>
 
 ```plaintext
@@ -16,4 +16,3 @@ my-project/
 │   └── structure.json
 └── README.md
 ```
-</details>
