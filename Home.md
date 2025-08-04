@@ -2,7 +2,6 @@
 <details>
 <summary>Click to expand/collapse</summary>
 
-```plaintext
 my-project/
 ├── src/
 │   ├── main/
@@ -15,5 +14,5 @@ my-project/
 │   ├── index.html
 │   └── structure.json
 └── README.md
-```
+
 </details>
