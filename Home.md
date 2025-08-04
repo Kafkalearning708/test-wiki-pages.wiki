@@ -15,8 +15,7 @@
     
     - <details>
       <summary>📁 java/</summary>
-     - <details>
-       <summary> - com/example/integration/cash/transfer/service/ </summary>
+      - com/example/integration/cash/transfer/service/ 
           - constants/
           - dto/
           - entity/
@@ -26,7 +25,6 @@
           - service/
           - serviceImpl/
           - utils/
-         </details>
       </details>
     
     - 📁 resources/
