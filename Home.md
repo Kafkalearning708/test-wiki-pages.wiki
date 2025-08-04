@@ -15,6 +15,7 @@
     
     - <details>
       <summary>📁 java/</summary>
+      ```
       - com/example/integration/cash/transfer/service/
         - constants/
         - dto/
@@ -25,6 +26,7 @@
         - service/
         - serviceImpl/
         - utils/
+       ```
       </details>
     
     - 📁 resources/
