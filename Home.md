@@ -1,27 +1,25 @@
-## Project Structure
-- <details>
-  <summary>📁 my-project/</summary>
-  
-  - <details>
-    <summary>📁 src/</summary>
-    
-    - <details>
-      <summary>📁 main/</summary>
+##Project Structure
 
-      - Router/
-      - Mapper/
-      - Transformer/
+-<details>
+	<summary> Cash-transfer-service</summary>
+	-<details>
+		<summary> .github </summary>
+			- Workflows
+	<details>	
+	
+	-<details>
+		<summary> distribution </summary>
+			- helm
+	<details>
 
-      </details>
-    - <details>
-      <summary>📁 test/</summary>
-      - resources/
-      </details>
-    </details>
-  - <details>
-    <summary>📁 docs/</summary>
-    - index.html
-    - structure.json
-    </details>
-  - README.md
-  </details>
+	-<details>
+		<summary> src </summary>
+		-<details> 
+			<summary> main </summary>
+		<details>
+		-<details>
+			<summary> test </summary>
+		<details>
+	<details>	
+	
+<details>
