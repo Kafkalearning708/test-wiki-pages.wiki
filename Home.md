@@ -42,7 +42,7 @@ flowchart TD
 ```
 
 <details>
-<summary>📂 avro/</summary>
+<summary>📂 avro</summary>
 
 ```mermaid
 flowchart LR
@@ -60,7 +60,7 @@ avro -->       sourceSystemList.avsc
 </details>
 
 <details>
-<summary>📂 service/</summary>
+<summary>📂 service</summary>
 
 ```mermaid
 flowchart LR
@@ -78,7 +78,7 @@ service -->	TokenManager.java
 
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 constants</summary>
 
 ```mermaid
 flowchart LR
@@ -90,7 +90,7 @@ constants --> SaxoResponseConstants.java
 
 
 <details>
-<summary>📂 dto/</summary>
+<summary>📂 dto</summary>
 
 ```mermaid
 
@@ -104,7 +104,7 @@ dto -->  StaticDataValuesDTO.java
 </details>
 
 <details>
-<summary>📂 entity/</summary>
+<summary>📂 entity</summary>
 
 ```mermaid
 
@@ -120,7 +120,7 @@ entity -->    StaticDataValuesEntity.java
 
 
 <details>
-<summary>📂 pojo/</summary>
+<summary>📂 pojo</summary>
 
 ```mermaid
 
@@ -132,7 +132,7 @@ pojo -->     Certificate.java
 
 
 <details>
-<summary>📂 repository/</summary>
+<summary>📂 repository</summary>
 
 ```mermaid
 
@@ -148,7 +148,7 @@ repository -->    StaticDataValuesRepository.java
 </details>
 
 <details>
-<summary>📂 route_enhancement /</summary>
+<summary>📂 route_enhancement </summary>
 
 ```mermaid
 
@@ -161,7 +161,7 @@ route_enhancement -->     RouteRegistryBuilder.java
 
 
 <details>
-<summary>📂 service/</summary>
+<summary>📂 service </summary>
 
 ```mermaid
 
@@ -174,7 +174,7 @@ service -->    SaxoToDatabaseService.java
 </details>
 
 <details>
-<summary>📂 serviceImpl /</summary>
+<summary>📂 serviceImpl </summary>
 
 ```mermaid
 
@@ -189,7 +189,7 @@ serviceImpl -->     SaxoToDatabaseServiceImpl.java
 
 
 <details>
-<summary>📂 utils/</summary>
+<summary>📂 utils </summary>
 
 ```mermaid
 
@@ -200,7 +200,7 @@ utils -->      CommonUtils.java
 </details>
 
 <details>
-<summary>📂 openapi/</summary>
+<summary>📂 openapi </summary>
 
 ```mermaid
 
@@ -209,7 +209,7 @@ openapi -->  cashTransferService.yaml
 </details>
 
 <details>
-<summary>📂 resources/</summary>
+<summary>📂 resources </summary>
 
 ```mermaid
 
@@ -221,7 +221,7 @@ resources -->   static_data_values.json
 </details>
 
 <details>
-<summary>📂 xjb/ xsd/</summary>
+<summary>📂 xjb / xsd </summary>
 
 ```mermaid
 
@@ -232,7 +232,7 @@ xsd -->   CashJournal.xsd
 </details>
 
 <details>
-<summary>📂 common/</summary>
+<summary>📂 common </summary>
 
 ```mermaid
 
@@ -244,7 +244,7 @@ common -->     Header.xsd
 
 
 <details>
-<summary>📂 test/</summary>
+<summary>📂 test </summary>
 
 ```mermaid
 
@@ -266,7 +266,7 @@ test -->         TestRetryFlagStatus.java
 
 
 <details>
-<summary>📂 resources(test)/</summary>
+<summary>📂 resources(test) </summary>
 
 ```mermaid
 
@@ -280,7 +280,7 @@ resources(test) -->   validateTransferRequest.json
 </details>
 
 <details>
-<summary>📂 mappings/</summary>
+<summary>📂 mappings </summary>
 
 ```mermaid
 
