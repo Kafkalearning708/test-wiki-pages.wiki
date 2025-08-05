@@ -36,8 +36,8 @@ flowchart TD
 
    
     
-    test --> test-java ["java (test)"]
-    test --> test-resources ["resources (test)"]
+    test --> test-java["java (test)"]
+    test --> test-resources["resources (test)"]
  
 
 
