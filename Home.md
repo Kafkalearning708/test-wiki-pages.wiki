@@ -55,7 +55,8 @@ avro -->       executionMarketRecord.avsc
 avro -->       instrumentRecord.avsc
 avro -->       nackResponses.avsc
 avro -->       settlementObligation.avsc
-avro -->       sourceSystemList.avsc```
+avro -->       sourceSystemList.avsc
+```
 </details>
 
 <details>
@@ -71,7 +72,8 @@ service -->	Mapper.java
 service -->	OpenApiRouter.java
 service -->	Router.java
 service -->	SaxoTransfersProcessor.java
-service -->	TokenManager.java```
+service -->	TokenManager.java
+```
 </details>
 
 
@@ -84,7 +86,8 @@ service -->	TokenManager.java```
 flowchart LR
 constants --> GlobalConstants.java
 
-constants --> SaxoResponseConstants.java```
+constants --> SaxoResponseConstants.java
+```
 </details>
 
 
