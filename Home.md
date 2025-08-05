@@ -41,7 +41,7 @@ flowchart TD
 
 ```
 
- <details>
+<details>
 <summary>📂 avro/</summary>
 
 ```mermaid
@@ -55,11 +55,37 @@ avro -->       executionMarketRecord.avsc
 avro -->       instrumentRecord.avsc
 avro -->       nackResponses.avsc
 avro -->       settlementObligation.avsc
-avro -->       sourceSystemList.avsc
-
-```
+avro -->       sourceSystemList.avsc```
 </details>
 
+<details>
+<summary>?? service/</summary>
+
+```mermaid
+flowchart LR
+service -->	Application.java
+service -->	BeanConfig.java
+service -->	CrossRef.java
+service -->	GenerateJwtTokenProcessor.java
+service -->	Mapper.java
+service -->	OpenApiRouter.java
+service -->	Router.java
+service -->	SaxoTransfersProcessor.java
+service -->	TokenManager.java```
+</details>
+
+
+
+
+<details>
+<summary>?? constants/</summary>
+
+```mermaid
+flowchart LR
+constants --> GlobalConstants.java
+
+constants --> SaxoResponseConstants.java```
+</details>
 
 
 
