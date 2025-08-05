@@ -6,7 +6,7 @@ flowchart TD
     Root --> Client_Side
     Root --> Sever_side
     Root --> wiki
-
+```
 <details>
 <summary>📁 Client-Side/</summary>
 
