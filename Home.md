@@ -33,6 +33,12 @@ flowchart TD
     service --> route_enhancement
     service --> serviceImpl
     service --> utils
+
+    subgraph utils [📁 utils]
+    direction TB
+    testUtils[📄 Test1.java]
+    mainUtils[📄 Test2.java]
+    end
     
     test --> test-java["java (test)"]
     test --> test-resources["resources (test)"]
