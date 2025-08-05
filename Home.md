@@ -90,7 +90,7 @@ constants --> SaxoResponseConstants.java
 
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
@@ -104,7 +104,7 @@ dto -->  StaticDataValuesDTO.java
 </details>
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
@@ -120,7 +120,7 @@ entity -->    StaticDataValuesEntity.java
 
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
@@ -132,7 +132,7 @@ pojo -->     Certificate.java
 
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
@@ -148,7 +148,7 @@ repository -->    StaticDataValuesRepository.java
 </details>
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
@@ -161,7 +161,7 @@ route_enhancement -->     RouteRegistryBuilder.java
 
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
@@ -174,7 +174,7 @@ service -->    SaxoToDatabaseService.java
 </details>
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
@@ -189,7 +189,7 @@ serviceImpl -->     SaxoToDatabaseServiceImpl.java
 
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
@@ -200,7 +200,7 @@ utils -->      CommonUtils.java
 </details>
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
@@ -209,7 +209,7 @@ openapi -->  cashTransferService.yaml
 </details>
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
@@ -221,7 +221,7 @@ resources -->   static_data_values.json
 </details>
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
@@ -232,7 +232,7 @@ xsd -->  CashJournal.xsd
 </details>
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
@@ -245,7 +245,7 @@ common -->     Header.xsd
 
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
@@ -267,7 +267,7 @@ test -->         TestRetryFlagStatus.java
 
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
@@ -281,7 +281,7 @@ resources(test) -->   validateTransferRequest.json
 </details>
 
 <details>
-<summary>?? constants/</summary>
+<summary>📂 constants/</summary>
 
 ```mermaid
 
