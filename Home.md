@@ -93,6 +93,7 @@ constants --> SaxoResponseConstants.java
 <summary>📂 dto</summary>
 
 ```mermaid
+flowchart LR
 
 dto -->  AuditableDTO.java
 dto -->  AuditHistoryDTO.java
@@ -107,6 +108,7 @@ dto -->  StaticDataValuesDTO.java
 <summary>📂 entity</summary>
 
 ```mermaid
+flowchart LR
 
 entity -->    AuditableEntity.java
 entity -->    CashTransferConfigEntity.java
@@ -123,6 +125,7 @@ entity -->    StaticDataValuesEntity.java
 <summary>📂 pojo</summary>
 
 ```mermaid
+flowchart LR
 
 pojo -->     CashTransferInitiatePojo.java
 pojo -->     Certificate.java
@@ -135,6 +138,7 @@ pojo -->     Certificate.java
 <summary>📂 repository</summary>
 
 ```mermaid
+flowchart LR
 
 repository -->    CashTransferConfigRepository.java
 repository -->    CashTransferRequestsRepository.java
@@ -151,6 +155,7 @@ repository -->    StaticDataValuesRepository.java
 <summary>📂 route_enhancement </summary>
 
 ```mermaid
+flowchart LR
 
 route_enhancement -->     DynamicRouteRegistry.java
 route_enhancement -->     RouteCondition.java
@@ -164,6 +169,7 @@ route_enhancement -->     RouteRegistryBuilder.java
 <summary>📂 service </summary>
 
 ```mermaid
+flowchart LR
 
 service -->    CashTransferRequestsService.java
 service -->    CommonService.java
@@ -177,6 +183,7 @@ service -->    SaxoToDatabaseService.java
 <summary>📂 serviceImpl </summary>
 
 ```mermaid
+flowchart LR
 
 serviceImpl -->     BaseImpl.java
 serviceImpl -->     CashTransferRequestsImpl.java
@@ -192,6 +199,7 @@ serviceImpl -->     SaxoToDatabaseServiceImpl.java
 <summary>📂 utils </summary>
 
 ```mermaid
+flowchart LR
 
 utils -->      BigDecimalUtils.java
 utils -->      CommonUtils.java
@@ -203,6 +211,7 @@ utils -->      CommonUtils.java
 <summary>📂 openapi </summary>
 
 ```mermaid
+flowchart LR
 
 openapi -->  cashTransferService.yaml
 ```
@@ -212,6 +221,7 @@ openapi -->  cashTransferService.yaml
 <summary>📂 resources </summary>
 
 ```mermaid
+flowchart LR
 
 resources -->   application.yml
 resources -->   cash_transfer_config_values.json
@@ -224,6 +234,7 @@ resources -->   static_data_values.json
 <summary>📂 xjb / xsd </summary>
 
 ```mermaid
+flowchart LR
 
 xjb -->    bindings.xml
 xsd -->   CashJournal.xsd
@@ -235,6 +246,7 @@ xsd -->   CashJournal.xsd
 <summary>📂 common </summary>
 
 ```mermaid
+flowchart LR
 
 common -->     Footer.xsd
 common -->     Header.xsd
@@ -247,6 +259,7 @@ common -->     Header.xsd
 <summary>📂 test </summary>
 
 ```mermaid
+flowchart LR
 
 test -->         AppTest.java
 test -->         AvroInitializer.java
@@ -269,6 +282,7 @@ test -->         TestRetryFlagStatus.java
 <summary>📂 resources(test) </summary>
 
 ```mermaid
+flowchart LR
 
 resources(test) -->   application.yml
 resources(test) -->   initiateTransferRequestWithAuth.json
@@ -283,6 +297,7 @@ resources(test) -->   validateTransferRequest.json
 <summary>📂 mappings </summary>
 
 ```mermaid
+flowchart LR
 
 mappings -->    AuthorizeToken.json
 mappings -->    GetTransactionWIthExternalReference.json
