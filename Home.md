@@ -42,11 +42,24 @@ flowchart TD
 ```
 
  <details>
-<summary>📂 test/</summary>
+<summary>📂 avro/</summary>
 
 ```mermaid
 flowchart LR
-    test --> Test1
-    test --> Test2
+avro -->       accountRecord.avsc
+avro -->       actionList.avsc
+avro -->       cashTransferReference.avsc
+avro -->       cashTransferStatusUpdate.avsc
+avro -->       dealerRecord.avsc
+avro -->       executionMarketRecord.avsc
+avro -->       instrumentRecord.avsc
+avro -->       nackResponses.avsc
+avro -->       settlementObligation.avsc
+avro -->       sourceSystemList.avsc
+
 ```
 </details>
+
+
+
+
