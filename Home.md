@@ -90,7 +90,7 @@ constants --> SaxoResponseConstants.java
 
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 dto/</summary>
 
 ```mermaid
 
@@ -104,7 +104,7 @@ dto -->  StaticDataValuesDTO.java
 </details>
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 entity/</summary>
 
 ```mermaid
 
@@ -120,7 +120,7 @@ entity -->    StaticDataValuesEntity.java
 
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 pojo/</summary>
 
 ```mermaid
 
@@ -132,7 +132,7 @@ pojo -->     Certificate.java
 
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 repository/</summary>
 
 ```mermaid
 
@@ -148,7 +148,7 @@ repository -->    StaticDataValuesRepository.java
 </details>
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 route_enhancement /</summary>
 
 ```mermaid
 
@@ -161,7 +161,7 @@ route_enhancement -->     RouteRegistryBuilder.java
 
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 service/</summary>
 
 ```mermaid
 
@@ -174,7 +174,7 @@ service -->    SaxoToDatabaseService.java
 </details>
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 serviceImpl /</summary>
 
 ```mermaid
 
@@ -189,7 +189,7 @@ serviceImpl -->     SaxoToDatabaseServiceImpl.java
 
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 utils/</summary>
 
 ```mermaid
 
@@ -200,7 +200,7 @@ utils -->      CommonUtils.java
 </details>
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 openapi/</summary>
 
 ```mermaid
 
@@ -209,7 +209,7 @@ openapi -->  cashTransferService.yaml
 </details>
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 resources/</summary>
 
 ```mermaid
 
@@ -221,23 +221,22 @@ resources -->   static_data_values.json
 </details>
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 xjb/ xsd/</summary>
 
 ```mermaid
 
 xjb -->    bindings.xml
-xsd -->  CashJournal.xsd
+xsd -->   CashJournal.xsd
 
 ```
 </details>
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 common/</summary>
 
 ```mermaid
 
 common -->     Footer.xsd
-
 common -->     Header.xsd
 
 ```
@@ -245,7 +244,7 @@ common -->     Header.xsd
 
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 test/</summary>
 
 ```mermaid
 
@@ -267,7 +266,7 @@ test -->         TestRetryFlagStatus.java
 
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 resources(test)/</summary>
 
 ```mermaid
 
@@ -281,7 +280,7 @@ resources(test) -->   validateTransferRequest.json
 </details>
 
 <details>
-<summary>📂 constants/</summary>
+<summary>📂 mappings/</summary>
 
 ```mermaid
 
