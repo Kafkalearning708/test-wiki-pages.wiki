@@ -38,12 +38,8 @@ flowchart TD
     
     test --> test-java["java (test)"]
     test --> test-resources["resources (test)"]
- 
 
-
-```
-
-<details>
+ <details>
 <summary>📂 test/</summary>
 
 ```mermaid
@@ -52,3 +48,7 @@ flowchart LR
     test --> Test2
 ```
 </details>
+
+
+```
+
