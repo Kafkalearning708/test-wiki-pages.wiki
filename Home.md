@@ -34,12 +34,19 @@ flowchart TD
     service --> serviceImpl
     service --> utils
 
-    subgraph utils [📁 utils]
-    direction TB
-    testUtils[📄 Test1.java]
-    mainUtils[📄 Test2.java]
-    end
+   
     
     test --> test-java["java (test)"]
     test --> test-resources["resources (test)"]
+ 
+    <details>
+<summary>📂 test/</summary>
+
+```mermaid
+flowchart LR
+    test --> Test1
+    test --> Test2
+```
+</details>
+
 ```
